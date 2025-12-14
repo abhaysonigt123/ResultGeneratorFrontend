@@ -1,0 +1,5 @@
+[
+{ "id": 1, "rollNo": "101", "name": "Rohan Sharma", "class": "3", "section": "A", "age": 8 },
+{ "id": 2, "rollNo": "102", "name": "Priya Patel", "class": "3", "section": "A", "age": 9 },
+{ "id": 3, "rollNo": "103", "name": "Amit Verma", "class": "3", "section": "B", "age": 8 }
+]
